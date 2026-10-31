@@ -21,3 +21,8 @@ Regras exclusivamente do Livro do Jogador fornecido, edição original de 2014. 
 ## Publicação
 
 GitHub Pages publica a branch main, pasta raiz. index.html é a entrada pública; luci-ui.html é a versão original para uso local. Após atualizar main, acompanhe o deployment no GitHub.
+
+
+## Acesso offline e salvamento
+
+Consulte [OFFLINE.md](OFFLINE.md). A sessão é salva automaticamente no navegador com cópia em IndexedDB; o Caderno permite backup e vínculo opcional de arquivo JSON. Abra o site uma vez com conexão e espere o aviso de disponibilidade offline.
