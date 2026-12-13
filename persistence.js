@@ -74,7 +74,7 @@
   document.addEventListener('input', event => {
     const el = event.target;
     if (el.id === 'notebook') return; // Already connected to save() by the sheet.
-    const limits = {humanHp:25,tempHp:9999,beastHp:current()?.hp || 0,d8:2,d10:1,deathSuccess:3,deathFail:3};
+    const limits = {humanHp:D.hp,tempHp:9999,beastHp:current()?.hp || 0,d8:2,d10:1,deathSuccess:3,deathFail:3};
     const resourceLimits = {slots:3,wild:2,hands:5,divine:2};
     const resource = el.dataset.resource;
     if (resource in resourceLimits && el.value !== '') {

@@ -1,4 +1,4 @@
-const CACHE='luci-offline-20261031-v2';
+const CACHE='luci-offline-20261213-hp31';
 const ASSETS=["./OFFLINE.md","./", "./cao-da-morte-ficha-referencia.png", "./documentos.html", "./index.html", "./LEIA-ME.md", "./livro-do-jogador.pdf", "./luci-consulta-rapida.docx", "./luci-consulta-rapida.md", "./luci-dados.json", "./luci-direcao-visual.md", "./luci-documentacao-editavel.md", "./luci-ficha.docx", "./luci-ficha.md", "./luci-formas-prompts.md", "./luci-gato.png", "./luci-guia-completo.docx", "./luci-guia-completo.md", "./luci-historia.docx", "./luci-historia.md", "./luci-lobo-atroz.png", "./luci-ui.html", "./luci-urso.png", "./luci.png", "./manifest.webmanifest", "./persistence.js", "./README.md"];
 self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(ASSETS);await self.skipWaiting()})()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{for(const name of await caches.keys())if(name.startsWith('luci-offline-')&&name!==CACHE)await caches.delete(name);await self.clients.claim()})()));

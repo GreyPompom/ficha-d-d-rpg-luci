@@ -14,7 +14,7 @@ Abra **luci-ui.html** no navegador para usar a interface. Mantenha **luci.png** 
 
 ## Valores atuais
 
-Druida 2 Círculo da Lua / Paladino 1. FOR 13, DES 14, CON 14, INT 15, SAB 16, CAR 13. Proficiência +2. PV 25 por valores fixos provisórios. CA 15 com couro e escudo de madeira. CD druida 13, ataque mágico +5, Ilusão Menor CD 12. Cinco preparadas, três espaços de 1º nível. Urso Marrom e Lobo Atroz já vistos.
+Druida 2 Círculo da Lua / Paladino 1. FOR 13, DES 14, CON 14, INT 15, SAB 16, CAR 13. Proficiência +2. PV máximos gnômicos 31, conforme atualização do jogador. CA 15 com couro e escudo de madeira. CD druida 13, ataque mágico +5, Ilusão Menor CD 12. Cinco preparadas, três espaços de 1º nível. Urso Marrom e Lobo Atroz já vistos.
 
 FOR e CAR foram elevados por autorização informada do mestre; não são bônus raciais. Ainda precisam ser confirmados: método dos PV, tipo da besta, quantidades de azagaias/virotes, saldo atual e compatibilidade de Cura pelas Mãos com anatomia animal. Nenhuma regra de paladino 2 foi aplicada.
 

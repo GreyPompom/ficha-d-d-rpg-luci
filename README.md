@@ -26,3 +26,6 @@ GitHub Pages publica a branch main, pasta raiz. index.html é a entrada pública
 ## Acesso offline e salvamento
 
 Consulte [OFFLINE.md](OFFLINE.md). A sessão é salva automaticamente no navegador com cópia em IndexedDB; o Caderno permite backup e vínculo opcional de arquivo JSON. Abra o site uma vez com conexão e espere o aviso de disponibilidade offline.
+
+
+PV máximos atuais na interface: **31** na forma gnômica. Os PV de sessão já salvos são preservados; descanso longo recupera até 31. As estatísticas das formas animais permanecem as mesmas.
